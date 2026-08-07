@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio - M. Fakhri zainul Asikin | TKJ Specialist</title>
+    <!-- Tailwind CSS untuk Styling Cepat -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- FontAwesome untuk Icon -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- AOS Animation Library -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <style>
+        /* Latar Belakang Alam dengan Nuansa Hijau & Putih Transparan */
+        body {
+            background: linear-gradient(rgba(240, 253, 244, 0.85), rgba(220, 252, 231, 0.9)), 
+                        url('https://images.unsplash.com/photo-1511497584788-876761142212?auto=format&fit=crop&w=1920&q=80') no-repeat center center fixed;
+            background-size: cover;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            color: #1f2937;
+            overflow-x: hidden;
+        }
+
+        /* Border Foto Tema Alam (Daun/Organik) */
+        .nature-border {
+            border-radius: 63% 37% 54% 46% / 55% 48% 52% 45%;
+            box-shadow: 0 10px 30px rgba(22, 101, 52, 0.2);
+            transition: all 0.5s ease;
+            border: 5px solid #22c55e;
+        }
+        .nature-border:hover {
+            border-radius: 37% 63% 46% 54% / 48% 55% 45% 52%;
+            transform: scale(1.03);
+        }
+
+        /* Glassmorphism Transparan Hijau */
+        .glass-card {
+            background: rgba(255, 255, 255, 0.75);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(134, 239, 172, 0.4);
+        }
+
+        /* Animasi Tombol Sosial Media */
+        .social-btn {
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .social-btn:hover {
+            transform: translateY(-5px) scale(1.1);
+            box-shadow: 0 10px 20px rgba(34, 197, 94, 0.3);
+        }
+
+        /* Animasi Kotak Keahlian */
+        .skill-box {
+            transition: all 0.4s ease;
+            cursor: pointer;
+        }
+        .skill-box:active {
+            transform: scale(0.95);
+        }
+    </style>
+</head>
+<body class="min-h-screen">
+
+    <!-- Header / Navbar -->
+    <header class="fixed top-0 left-0 w-full z-50 glass-card shadow-sm" data-aos="fade-down" data-aos-duration="800">
+        <div class="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
+            <h1 class="text-xl font-bold text-green-800 flex items-center gap-2">
+                <i class="fa-solid fa-leaf text-green-600"></i> Fakhri.TKJ
+            </h1>
+            <nav class="hidden md:flex gap-6 font-medium text-green-900">
+                <a href="#about" class="hover:text-green-600 transition">Tentang</a>
+                <a href="#skills" class="hover:text-green-600 transition">Keahlian</a>
+                <a href="#contact" class="hover:text-green-600 transition">Kontak</a>
+            </nav>
+            <a href="https://wa.me/6288210544859" target="_blank" class="bg-green-600 text-white px-4 py-2 rounded-full font-medium hover:bg-green-700 transition shadow-md flex items-center gap-2">
+                <i class="fa-brands fa-whatsapp"></i> Chat WA
+            </a>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="max-w-5xl mx-auto px-6 pt-32 pb-20 space-y-24">
+
+        <!-- Section Hero / Perkenalan Diri -->
+        <section id="about" class="grid grid-cols-1 md:grid-cols-2 gap-10 items-center">
+            <!-- Kolom Foto & Tombol Ganti Foto -->
+            <div class="flex flex-col items-center" data-aos="fade-right" data-aos-duration="1000">
+                <div class="relative w-64 h-64 md:w-72 md:h-72 mb-6">
+                    <img id="profileImage" src="foto ktp.jpeg" alt="Foto Profil M. Fakhri zainul Asikin" class="w-full h-full object-cover nature-border">
+                    <div class="absolute -bottom-2 -right-2 bg-green-600 text-white p-3 rounded-full shadow-lg">
+                        <i class="fa-solid fa-network-wired"></i>
+                    </div>
+                </div>
+                <button onclick="changePhoto()" class="bg-emerald-700 hover:bg-emerald-800 text-white text-sm font-semibold px-5 py-2.5 rounded-full shadow-lg transition transform hover:scale-105 flex items-center gap-2">
+                    <i class="fa-solid fa-camera-rotate"></i> Ganti Foto Profil
+                </button>
+            </div>
+
+            <!-- Kolom Deskripsi -->
+            <div class="glass-card p-8 rounded-3xl shadow-xl space-y-4" data-aos="fade-left" data-aos-duration="1000">
+                <span class="bg-green-200 text-green-800 text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wider">Teknik Komputer & Jaringan</span>
+                <h2 class="text-3xl md:text-4xl font-extrabold text-green-900" id="profileName">M. Fakhri zainul Asikin</h2>
+                <p class="text-gray-700 leading-relaxed">
+                    Halo! Saya adalah seorang ahli di bidang **Teknik Komputer dan Jaringan (TKJ)** yang berdedikasi tinggi. Memiliki penguasaan mendalam dalam hal konfigurasi jaringan, troubleshooting perangkat keras & lunak, serta administrasi sistem. Bersahabat dengan teknologi dan siap menghadirkan solusi jaringan terbaik dengan sentuhan harmoni alam.
+                </p>
+                <div class="pt-2 flex flex-wrap gap-3 text-sm text-green-900 font-medium">
+                    <span class="flex items-center gap-1 bg-white/60 px-3 py-1 rounded-lg"><i class="fa-solid fa-phone text-green-600"></i> 088210544859</span>
+                    <span class="flex items-center gap-1 bg-white/60 px-3 py-1 rounded-lg"><i class="fa-solid fa-envelope text-green-600"></i> 8stevmichael@gmail.com</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section Keahlian TKJ, Word, & Excel -->
+        <section id="skills" class="space-y-8" data-aos="fade-up" data-aos-duration="1000">
+            <div class="text-center space-y-2">
+                <h3 class="text-2xl md:text-3xl font-bold text-green-900">Keunggulan & Keahlian</h3>
+                <p class="text-gray-600">Klik pada kotak di bawah untuk melihat informasi interaktif keahlian saya.</p>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Keahlian 1: Jaringan Komputer -->
+                <div onclick="showSkillInfo('Jaringan Komputer', 'Ahli dalam konfigurasi LAN/WAN, Router MikroTik, Cisco, subnetting, dan pemeliharaan infrastruktur jaringan internet.')" class="skill-box glass-card p-6 rounded-2xl shadow-md text-center space-y-3 border-t-4 border-green-500">
+                    <div class="w-12 h-12 mx-auto bg-green-100 text-green-600 rounded-full flex items-center justify-center text-xl">
+                        <i class="fa-solid fa-router"></i>
+                    </div>
+                    <h4 class="font-bold text-lg text-green-900">Jaringan Komputer</h4>
+                    <p class="text-xs text-gray-600">Konfigurasi MikroTik, Cisco & LAN.</p>
+                </div>
+
+                <!-- Keahlian 2: Troubleshooting Hardware -->
+                <div onclick="showSkillInfo('Troubleshooting Hardware', 'Mahir dalam perbaikan komputer, perakitan PC, diagnosa kerusakan komponen hardware, serta perawatan berkala perangkat.')" class="skill-box glass-card p-6 rounded-2xl shadow-md text-center space-y-3 border-t-4 border-emerald-500">
+                    <div class="w-12 h-12 mx-auto bg-emerald-100 text-emerald-600 rounded-full flex items-center justify-center text-xl">
+                        <i class="fa-solid fa-screwdriver-wrench"></i>
+                    </div>
+                    <h4 class="font-bold text-lg text-green-900">Hardware & Software</h4>
+                    <p class="text-xs text-gray-600">Perakitan & perbaikan sistem komputer.</p>
+                </div>
+
+                <!-- Keahlian 3: Microsoft Word -->
+                <div onclick="showSkillInfo('Microsoft Word', 'Berpengalaman dalam penyusunan dokumen profesional, laporan teknis jaringan, pembuatan surat resmi, dan formatting dokumen tingkat lanjut.')" class="skill-box glass-card p-6 rounded-2xl shadow-md text-center space-y-3 border-t-4 border-blue-500">
+                    <div class="w-12 h-12 mx-auto bg-blue-100 text-blue-600 rounded-full flex items-center justify-center text-xl">
+                        <i class="fa-solid fa-file-word"></i>
+                    </div>
+                    <h4 class="font-bold text-lg text-green-900">Microsoft Word</h4>
+                    <p class="text-xs text-gray-600">Pembuatan dokumen & laporan profesional.</p>
+                </div>
+
+                <!-- Keahlian 4: Microsoft Excel -->
+                <div onclick="showSkillInfo('Microsoft Excel', 'Mampu mengelola data administratif menggunakan rumus logika, fungsi VLOOKUP/HLOOKUP, Pivot Table, dan pembuatan rekap data inventaris.')" class="skill-box glass-card p-6 rounded-2xl shadow-md text-center space-y-3 border-t-4 border-teal-500">
+                    <div class="w-12 h-12 mx-auto bg-teal-100 text-teal-600 rounded-full flex items-center justify-center text-xl">
+                        <i class="fa-solid fa-file-excel"></i>
+                    </div>
+                    <h4 class="font-bold text-lg text-green-900">Microsoft Excel</h4>
+                    <p class="text-xs text-gray-600">Pengolahan data, rumus & rekapitulasi.</p>
+                </div>
+            </div>
+
+            <!-- Box Tampilan Informasi Interaktif Keahlian -->
+            <div id="skillInfoBox" class="glass-card p-6 rounded-2xl shadow-lg border-l-8 border-green-600 hidden transition-all duration-300">
+                <h5 class="text-lg font-bold text-green-900 mb-1" id="skillTitle">Pilih keahlian di atas</h5>
+                <p class="text-gray-700 text-sm" id="skillDesc">Klik salah satu kotak keahlian untuk menampilkan detail informasi keahlian di sini.</p>
+            </div>
+        </section>
+
+        <!-- Section Media Sosial & Kontak -->
+        <section id="contact" class="glass-card p-8 rounded-3xl shadow-xl text-center space-y-6" data-aos="fade-up" data-aos-duration="1000">
+            <h3 class="text-2xl font-bold text-green-900">Terhubung Dengan Saya</h3>
+            <p class="text-gray-600 text-sm max-w-md mx-auto">Mari terhubung melalui platform sosial media di bawah ini untuk kolaborasi atau sekadar berdiskusi seputar dunia TKJ.</p>
+            
+            <div class="flex flex-wrap justify-center gap-4 pt-2">
+                <!-- WhatsApp -->
+                <a href="https://wa.me/6288210544859" target="_blank" class="social-btn bg-green-500 text-white w-12 h-12 rounded-full flex items-center justify-center text-xl shadow-md" title="WhatsApp">
+                    <i class="fa-brands fa-whatsapp"></i>
+                </a>
+                <!-- Instagram -->
+                <a href="https://instagram.com/paiisuka.americano" target="_blank" class="social-btn bg-gradient-to-tr from-yellow-500 via-pink-500 to-purple-600 text-white w-12 h-12 rounded-full flex items-center justify-center text-xl shadow-md" title="Instagram">
+                    <i class="fa-brands fa-instagram"></i>
+                </a>
+                <!-- TikTok -->
+                <a href="https://tiktok.com/@ren.n101" target="_blank" class="social-btn bg-black text-white w-12 h-12 rounded-full flex items-center justify-center text-xl shadow-md" title="TikTok">
+                    <i class="fa-brands fa-tiktok"></i>
+                </a>
+                <!-- YouTube -->
+                <a href="https://youtube.com/@fakhrizainul" target="_blank" class="social-btn bg-red-600 text-white w-12 h-12 rounded-full flex items-center justify-center text-xl shadow-md" title="YouTube">
+                    <i class="fa-brands fa-youtube"></i>
+                </a>
+                <!-- Facebook -->
+                <a href="https://facebook.com/muhammadfakhri" target="_blank" class="social-btn bg-blue-600 text-white w-12 h-12 rounded-full flex items-center justify-center text-xl shadow-md" title="Facebook">
+                    <i class="fa-brands fa-facebook-f"></i>
+                </a>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="text-center py-6 text-green-900 text-sm glass-card border-t">
+        <p>&copy; 2026 M. Fakhrizainul Asikin. Jurusan Teknik Komputer dan Jaringan. All Rights Reserved.</p>
+    </footer>
+
+    <!-- AOS Script Initialization -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        // Inisialisasi Library Animasi AOS dengan pengaturan ulang saat scroll kembali ke atas
+        AOS.init({
+            once: false, // Animasi akan berulang saat scroll ke atas dan ke bawah
+            mirror: true // Elemen akan menghilang/animasi ulang saat di-scroll kembali ke atas
+        });
+
+        // Daftar foto cadangan untuk tombol "Ganti Foto"
+        const photoList = [
+            "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=500&q=80",
+            "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=500&q=80",
+            "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=500&q=80"
+        ];
+        let currentPhotoIndex = 0;
+
+        // Fungsi Tombol Ganti Foto
+        function changePhoto() {
+            currentPhotoIndex = (currentPhotoIndex + 1) % photoList.length;
+            const profileImg = document.getElementById('profileImage');
+            profileImg.style.opacity = '0';
+            setTimeout(() => {
+                profileImg.src = photoList[currentPhotoIndex];
+                profileImg.style.opacity = '1';
+            }, 200);
+        }
+        // Tambahkan transisi halus untuk gambar profil
+        document.getElementById('profileImage').style.transition = 'opacity 0.3s ease';
+
+        // Fungsi Menampilkan Informasi Keahlian secara Interaktif
+        function showSkillInfo(title, description) {
+            const infoBox = document.getElementById('skillInfoBox');
+            const titleEl = document.getElementById('skillTitle');
+            const descEl = document.getElementById('skillDesc');
+
+            infoBox.classList.remove('hidden');
+            // Efek kedip/animasi kecil saat diklik
+            infoBox.style.transform = 'scale(0.98)';
+            setTimeout(() => {
+                infoBox.style.transform = 'scale(1)';
+                titleEl.innerText = title;
+                descEl.innerText = description;
+            }, 150);
+            
+            // Auto scroll tipis ke kotak informasi agar mudah dibaca di layar HP
+            infoBox.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+        }
+    </script>
+</body>
+</html>
